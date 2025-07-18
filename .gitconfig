@@ -32,7 +32,7 @@
 
 	# Show verbose output about tags, branches or remotes
 	tags = tag -l
-	branches = branch --all
+	branches = branch --no-merged
 	remotes = remote --verbose
 
 	# List aliases.
@@ -73,7 +73,7 @@
 	whoami = config user.email
 
   # ignore further changes to a file
-  ignore = "!f() { git update-index --assume-unchanged $1 }; f"
+  ignore = "!f() { git update-index --assume-unchanged $@ ; }; f"
 
 [apply]
 
@@ -205,3 +205,6 @@
 [diff "sopsdiffer"]
 	textconv = sops -d --config /dev/null
 
+[user]
+	name = nassim.guelbi
+	email = nassim.guelbi@adacor.com

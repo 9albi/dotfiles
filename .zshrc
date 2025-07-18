@@ -272,16 +272,25 @@ eval "$(mise activate zsh)"
 
 # --- homebrew --- #
 if [ "$SYSTEM" == "Darwin" ]; then
-  unalias brew 2>/dev/null
-  brewser=$(stat -f "%Su" $(which brew))
-  alias brew='sudo -Hu '$brewser' brew'
+ # unalias brew 2>/dev/null
+ # brewser=$(stat -f "%Su" $(which brew))
+ # alias brew='sudo -Hu '$brewser' brew'
+ # HOMEBREW_PREFIX="/usr/local"
 
-  HOMEBREW_PREFIX="/usr/local"
-  source $HOMEBREW_PREFIX/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+ HOMEBREW_PREFIX="$HOME/brew"
+ source $HOMEBREW_PREFIX/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 else
-  source ~/.zsh/zsh-autosuggestions/zsh-autosuggestions.zsh
+ source ~/.zsh/zsh-autosuggestions/zsh-autosuggestions.zsh
 fi
+
+
+function myip {
+  _my_ip=`curl https://ipinfo.io/ip -s`
+  echo $_my_ip  | tee >(pbcopy)
+}
 
 export PATH="$HOME/.local/bin/:$HOME/scripts/:$PATH"
 export PATH="/usr/local/sbin:$PATH"
 
+# Source private overrides, if any
+[[ -f ~/.zshrc.local ]] && source ~/.zshrc.local

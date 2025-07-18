@@ -44,6 +44,8 @@ PATH="$HOME/.fzf/bin:$PATH"
 # Rancher
 PATH="$HOME/.rd/bin:$PATH"
 
+# Homebrew
+export PATH=$HOME/brew/bin:$PATH
 
 export PATH="$HOME/.local/bin/:$HOME/scripts/:$PATH"
 export PATH="/usr/local/sbin:$PATH"

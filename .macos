@@ -13,6 +13,9 @@ while true; do
   kill -0 "$$" || exit
 done 2>/dev/null &
 
+# Set Timezone to Berlin Time
+sudo systemsetup -settimezone Europe/Berlin
+
 ##############################################################################
 #  INPUT & TRACKPAD
 ##############################################################################

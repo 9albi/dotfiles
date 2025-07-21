@@ -208,3 +208,6 @@
 [user]
 	name = nassim.guelbi
 	email = nassim.guelbi@adacor.com
+
+[rebase]
+	autoStash = true

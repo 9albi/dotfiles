@@ -14,7 +14,7 @@ while true; do
 done 2>/dev/null &
 
 # Set Timezone to Berlin Time
-sudo systemsetup -settimezone Europe/Berlin
+# sudo systemsetup -settimezone "Europe/Berlin"
 
 ##############################################################################
 #  INPUT & TRACKPAD
@@ -22,24 +22,28 @@ sudo systemsetup -settimezone Europe/Berlin
 defaults write NSGlobalDomain com.apple.mouse.linear -bool true # no acceleration
 defaults write -g com.apple.mouse.scaling 0.875                 # ≈ “tick 4”
 
-defaults read com.apple.AppleMultitouchTrackpad
 defaults write com.apple.AppleMultitouchTrackpad TrackpadThreeFingerDrag -bool true
 defaults write com.apple.driver.AppleBluetoothMultitouch.trackpad TrackpadThreeFingerDrag -bool true
 
 defaults write NSGlobalDomain NSAutomaticPeriodSubstitutionEnabled -bool false
 
+defaults write -g InitialKeyRepeat -int 25
+defaults write -g KeyRepeat -int 2
+
+# disable press and hold for special characters
+defaults write -g ApplePressAndHoldEnabled -bool false
+
 ##############################################################################
 #  FINDER & UI
 ##############################################################################
-
 # Show Battery percentage in Menu bar, works for internal batteries and UPS
-/usr/bin/defaults -currentHost write com.apple.controlcenter BatteryShowPercentage -bool true
+defaults -currentHost write com.apple.controlcenter BatteryShowPercentage -bool true
 
 # Show Path Bar
-/usr/bin/defaults write com.apple.finder ShowPathbar -bool true
+defaults write com.apple.finder ShowPathbar -bool true
 
 # Show Status Bar
-/usr/bin/defaults write com.apple.finder ShowStatusBar -bool true
+defaults write com.apple.finder ShowStatusBar -bool true
 
 # Show full path
 defaults write com.apple.finder _FXShowPosixPathInTitle -bool true
@@ -48,7 +52,7 @@ defaults write com.apple.finder _FXShowPosixPathInTitle -bool true
 defaults write com.apple.finder AppleShowAllFiles -bool true
 
 # Show Scroll Bars Always
-/usr/bin/defaults write -g AppleShowScrollBars -string "Always"
+defaults write -g AppleShowScrollBars -string "Always"
 
 # Use list view in all Finder windows:
 defaults write com.apple.finder FXPreferredViewStyle -string “Nlsv”
@@ -64,10 +68,10 @@ defaults write NSGlobalDomain PMPrintingExpandedStateForPrint -bool true
 defaults write NSGlobalDomain PMPrintingExpandedStateForPrint2 -bool true
 
 # Disable Photos.app from opening when a device or card is plugged in
-/usr/bin/defaults -currentHost write com.apple.ImageCapture disableHotPlug -bool true
+defaults -currentHost write com.apple.ImageCapture disableHotPlug -bool true
 
 # Default to local files instead of iCloud
-/usr/bin/defaults write NSGlobalDomain NSDocumentSaveNewDocumentsToCloud -bool false
+defaults write NSGlobalDomain NSDocumentSaveNewDocumentsToCloud -bool false
 
 ##############################################################################
 #  KEYBOARD

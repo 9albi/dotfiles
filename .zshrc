@@ -291,6 +291,7 @@ function myip {
 
 export PATH="$HOME/.local/bin/:$HOME/scripts/:$PATH"
 export PATH="/usr/local/sbin:$PATH"
+export STARSHIP_CONFIG="$HOME/.config/starship/starship.toml"
 
 # Source private overrides, if any
 [[ -f ~/.zshrc.local ]] && source ~/.zshrc.local

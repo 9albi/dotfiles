@@ -33,5 +33,4 @@ for item in "$DOTFILES_DIR"/*(D); do
   fi
 done
 
-ln -sfn "$DOTFILES_DIR/starship.toml" "$XDG_CONFIG_HOME/starship.toml"
-ln -sfn "$DOTFILES_DIR/scripts" "$HOME/scripts"
+ln -sfn "$DOTFILES_DIR/bin" "$HOME/bin"

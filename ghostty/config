@@ -1,4 +1,9 @@
-theme = "GruvboxDarkHard"
 font-family = "CaskaydiaMono Nerd Font Mono"
-macos-titlebar-style = hidden
+window-padding-y = 2,0
+window-padding-balance = true
+window-decoration = false
+# macos-titlebar-style = hidden
 macos-option-as-alt = true
+background-opacity = 0.8
+adjust-underline-position = 4
+window-theme = ghostty

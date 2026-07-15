@@ -5,6 +5,7 @@
                 "rules": [
                     {
                         "description": "Use Backspace as Go to Previous Folder",
+                        "enabled": false,
                         "manipulators": [
                             {
                                 "conditions": [
@@ -402,7 +403,8 @@
                         "vendor_id": 4152
                     },
                     "ignore": false,
-                    "mouse_flip_vertical_wheel": true
+                    "mouse_flip_vertical_wheel": true,
+                    "pointing_motion_xy_multiplier": 1.5
                 },
                 {
                     "identifiers": {
@@ -419,7 +421,35 @@
                         "vendor_id": 1133
                     },
                     "ignore": false,
-                    "mouse_flip_vertical_wheel": true
+                    "mouse_flip_vertical_wheel": true,
+                    "pointing_motion_xy_multiplier": 1.3
+                },
+                {
+                    "identifiers": {
+                        "is_pointing_device": true,
+                        "product_id": 45105,
+                        "vendor_id": 1133
+                    },
+                    "ignore": false,
+                    "mouse_flip_vertical_wheel": true,
+                    "pointing_motion_xy_multiplier": 1.4
+                },
+                {
+                    "fn_function_keys": [
+                        {
+                            "from": { "key_code": "f1" },
+                            "to": [{ "key_code": "f1" }]
+                        },
+                        {
+                            "from": { "key_code": "f2" },
+                            "to": [{ "key_code": "f2" }]
+                        }
+                    ],
+                    "identifiers": {
+                        "is_keyboard": true,
+                        "product_id": 591,
+                        "vendor_id": 1452
+                    }
                 }
             ],
             "fn_function_keys": [

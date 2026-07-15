@@ -3,11 +3,12 @@
     "lazyvim.plugins.extras.coding.luasnip",
     "lazyvim.plugins.extras.lang.json",
     "lazyvim.plugins.extras.lang.terraform",
+    "lazyvim.plugins.extras.lang.yaml",
     "lazyvim.plugins.extras.ui.treesitter-context",
     "lazyvim.plugins.extras.util.dot"
   ],
   "news": {
-    "NEWS.md": "10960"
+    "NEWS.md": "11866"
   },
   "version": 8
 }

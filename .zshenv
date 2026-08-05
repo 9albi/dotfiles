@@ -37,7 +37,7 @@ export KUBE_EDITOR="vim"
 export MANPAGER='less'
 
 # atuin
-PATH="$HOME/.atuin/bin:$PATH"
+command -v atuin >/dev/null 2>&1 && PATH="$HOME/.atuin/bin:$PATH"
 
 # fzf
 PATH="$HOME/.fzf/bin:$PATH"
@@ -47,6 +47,11 @@ PATH="$HOME/.rd/bin:$PATH"
 
 # Homebrew
 export PATH=$HOME/brew/bin:$PATH
+export PATH=$HOME/brew/opt/coreutils/libexec/gnubin:$PATH
 
-export PATH="$HOME/.local/bin/:$HOME/scripts/:$PATH"
+if [[ "$SYSTEM" =~ "Darwin" ]] then
+  export BROWSER="open -a firefox"
+fi
+
+export PATH=":$HOME/.local/bin:$HOME/scripts:$PATH"
 export PATH="/usr/local/sbin:$PATH"

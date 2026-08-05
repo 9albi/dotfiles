@@ -58,3 +58,6 @@ cquery_diagnostics.log
 # direnv
 .envrc*
 *.env
+
+# Ansible
+.ansible

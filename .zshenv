@@ -30,10 +30,11 @@ PATH="$GOPATH/bin:/usr/local/go/bin:$PATH"
 PATH="$HOME/.cargo/bin:$PATH"
 
 # nvim
-export VISUAL="nvim"
+export VISUAL="vim"
 export EDITOR=$VISUAL
-export KUBE_EDITOR="nvim"
-export MANPAGER='nvim +Man!'
+export KUBE_EDITOR="vim"
+#export MANPAGER='nvim +Man!'
+export MANPAGER='less'
 
 # atuin
 command -v atuin >/dev/null 2>&1 && PATH="$HOME/.atuin/bin:$PATH"

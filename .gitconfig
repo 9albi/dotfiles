@@ -87,6 +87,7 @@
 
 [core]
   isWork = false
+  editor = vim
 
 	# Use custom `.gitignore` and `.gitattributes`.
 	excludesfile = ~/.gitignore_global
@@ -208,6 +209,9 @@
 [user]
 	name = nassim.guelbi
 	email = nassim.guelbi@adacor.com
+
+[pull]
+	rebase = true
 
 [rebase]
 	autoStash = true

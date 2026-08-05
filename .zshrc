@@ -321,7 +321,7 @@ eval "$(direnv hook zsh)"
 # fi
 
 # --- mise --- #
-eval "$(mise activate zsh)"
+# eval "$(mise activate zsh)"
 
 
 # --- homebrew --- #
